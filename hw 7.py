@@ -6,7 +6,6 @@ logging.basicConfig(
     format="%(asctime)s - %(levelname)s - %(message)s",
     encoding="utf-8",
 )
-
 logging.info("Program has started!")
 
 try:
