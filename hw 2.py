@@ -41,3 +41,12 @@ for i in range(n, 0, -1):
     if i % 2 == 0:
         print(i, end=" ")
 print()
+
+
+n = int(input("Введіть число n: "))
+factorial = 1
+
+for i in range(1, n + 1):
+    factorial *= i
+
+print(f"Факторіал {n}! = {factorial}")
