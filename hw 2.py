@@ -52,3 +52,15 @@ for i in range(1, n + 1):
 print(f"Факторіал {n}! = {factorial}")
 
 
+
+score = int(input("Введіть кількість балів (0-100): "))
+if score < 0 or score > 100:
+    print("Некоректна кількість балів")
+elif score <= 49:
+    print("незадовільно")
+elif score <= 69:
+    print("задовільно")
+elif score <= 89:
+    print("добре")
+else:
+    print("відмінно")
