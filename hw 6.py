@@ -9,4 +9,4 @@ try:
     name = input("Введіть ім'я користувача: ")
     print(f"Вікова група користувача {name}: {users[name]}")
 except KeyError:
-    print(f"Виняток KeyError: Користувача з ім'ям '{name}' не знайдено у словнику.")
+    print(f"Виняток KeyError: Користувача з ім'ям '{name}' не знайдено у словнику. ")
