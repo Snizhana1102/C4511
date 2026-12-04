@@ -64,3 +64,24 @@ elif score <= 89:
     print("добре")
 else:
     print("відмінно")
+
+
+
+
+
+a = float(input("Введіть перше число (a): "))
+b = float(input("Введіть друге число (b): "))
+op = input("Введіть дію (+, -, *, /): ")
+if op == "+":
+    print("Результат:", a + b)
+elif op == "-":
+    print("Результат:", a - b)
+elif op == "*":
+    print("Результат:", a * b)
+elif op == "/":
+    if b == 0:
+        print("Ділення на нуль")
+    else:
+        print("Результат:", a / b)
+else:
+    print("Невідома дія")
