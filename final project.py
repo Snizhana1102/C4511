@@ -1,4 +1,3 @@
-
 import requests
 
 URL = "https://store.steampowered.com/api/storesearch/"
